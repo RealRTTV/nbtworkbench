@@ -1,3 +1,5 @@
+# Not Actively Maintained Anymore
+
 # <img src="icons/nbtworkbench.png" width=48> NBT Workbench
 
 ### [Downloads & Releases here!](https://github.com/RealRTTV/nbtworkbench/releases)
